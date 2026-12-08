@@ -1,0 +1,7 @@
+{
+  "Logistic Regression": 0.4924,
+  "Random Forest": 0.5837,
+  "XGBoost": 0.5588,
+  "TensorFlow ANN": 0.5502,
+  "Combined Ensemble (ML + ANN)": 0.5465
+}

@@ -1,0 +1,9 @@
+{
+  "weights": {
+    "Logistic Regression": 0.2485,
+    "Random Forest": 0.2491,
+    "XGBoost": 0.2527,
+    "TensorFlow ANN": 0.2497
+  },
+  "threshold": 0.5465
+}

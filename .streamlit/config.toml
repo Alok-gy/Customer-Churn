@@ -1,0 +1,3 @@
+# Theme is controlled dynamically in app.py (Dark / Light toggle) and via Streamlit Settings.
+[browser]
+gatherUsageStats = false

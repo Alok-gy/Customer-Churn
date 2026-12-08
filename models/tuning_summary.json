@@ -1,0 +1,57 @@
+{
+  "classical_ml": {
+    "Logistic Regression": {
+      "best_params": {
+        "class_weight": {
+          "0": 1.0,
+          "1": 2.0
+        },
+        "C": 2.0
+      },
+      "val_roc_auc": 0.8296
+    },
+    "Random Forest": {
+      "best_params": {
+        "n_estimators": 250,
+        "min_samples_leaf": 4,
+        "max_features": "log2",
+        "max_depth": 8,
+        "class_weight": "balanced_subsample"
+      },
+      "val_roc_auc": 0.8303
+    },
+    "XGBoost": {
+      "best_params": {
+        "subsample": 0.85,
+        "scale_pos_weight": 2.7683,
+        "reg_lambda": 5.0,
+        "n_estimators": 300,
+        "min_child_weight": 3,
+        "max_depth": 3,
+        "learning_rate": 0.02,
+        "colsample_bytree": 0.75
+      },
+      "val_roc_auc": 0.8351
+    }
+  },
+  "tensorflow_ann": {
+    "best_config": {
+      "units": [
+        64,
+        32,
+        16
+      ],
+      "dropout": 0.3,
+      "lr": 0.001,
+      "l2": 0.0001
+    },
+    "val_roc_auc": 0.8312
+  },
+  "high_recall_f2_thresholds": {
+    "Logistic Regression": 0.2662,
+    "Random Forest": 0.242,
+    "XGBoost": 0.2472,
+    "TensorFlow ANN": 0.2494,
+    "Combined Ensemble (ML + ANN)": 0.2428
+  }
+}
